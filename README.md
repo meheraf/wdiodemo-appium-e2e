@@ -39,11 +39,13 @@ wdiodemo-appium-e2e/
 └── src/
     ├── main/
     │   ├── java/com/wdiodemo/
-    │   │   ├── config/          # ConfigManager & test data loaders
+    │   │   ├── config/          # ConfigManager & TestDataReader
+    │   │   ├── constants/       # AppConstants & ExpectedMessages
     │   │   ├── driver/          # DriverManager (Appium service + AndroidDriver lifecycle)
-    │   │   ├── screens/         # Screen objects, BaseScreen & reusable components (NativeAlert)
+    │   │   ├── models/          # Immutable Java record models for testdata.json
+    │   │   ├── screens/         # Screen objects, BaseScreen & reusable components
     │   │   ├── steps/           # High-level user flow step classes
-    │   │   └── utils/           # ContextUtils, AppLifecycleUtils, gestures, ScreenshotUtils
+    │   │   └── utils/           # ContextUtils, AppLifecycleUtils, GestureUtils, ScreenshotUtils
     │   └── resources/
     │       ├── config.properties
     │       ├── testdata.json
