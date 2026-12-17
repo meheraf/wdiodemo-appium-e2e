@@ -1,0 +1,43 @@
+{
+  "invalidCredentials": {
+    "email": "test@",
+    "password": "123",
+    "confirmPassword": ""
+  },
+  "validLoginCredentials": {
+    "email": "test@webdriver.io",
+    "password": "Test1234!",
+    "confirmPassword": ""
+  },
+  "mismatchedSignUpCredentials": {
+    "email": "new@webdriver.io",
+    "password": "Test1234!",
+    "confirmPassword": "Test9999!"
+  },
+  "validSignUpCredentials": {
+    "email": "new@webdriver.io",
+    "password": "Test1234!",
+    "confirmPassword": "Test1234!"
+  },
+  "formData": {
+    "inputText": "Appium",
+    "dropdownOptionToSelect": "Appium is awesome",
+    "expectedDropdownOptions": [
+      "Select an item...",
+      "webdriver.io is awesome",
+      "Appium is awesome",
+      "This app is awesome"
+    ]
+  },
+  "swipeData": {
+    "firstCardTitle": "FULLY OPEN SOURCE",
+    "lastCardTitle": "COMPATIBLE",
+    "totalCards": 6,
+    "maxVerticalSwipes": 4
+  },
+  "puzzlePieces": [
+    "l1", "l2", "l3",
+    "c1", "c2", "c3",
+    "r1", "r2", "r3"
+  ]
+}
